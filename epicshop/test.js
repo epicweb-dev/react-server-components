@@ -144,6 +144,7 @@ async function main() {
 				stdio: 'inherit',
 				env: {
 					...process.env,
+					PW_DISABLE_TS_ESM: '1',
 					PORT: app.dev.portNumber,
 				},
 			})
@@ -207,6 +208,7 @@ async function main() {
 							reject: false,
 							env: {
 								...process.env,
+								PW_DISABLE_TS_ESM: '1',
 								PORT: app.dev.portNumber,
 							},
 						},
